@@ -1,0 +1,47 @@
+============================================================
+Tire Degradation & Pit Strategy Optimization Engine
+============================================================
+Loading race data...
+Loaded 1847 laps
+Cleaning data...
+Cleaned data: 743 laps remaining
+Creating target variable...
+Engineering features...
+Preparing feature matrix...
+Feature matrix shape: (687, 12)
+Splitting data...
+Train size: 549, Validation size: 138
+Training baseline model...
+Training XGBoost model...
+
+Evaluating models...
+
+Model Performance:
+MAE: 0.1234s
+RMSE: 0.1789s
+R²: 0.8912
+
+Generating visualizations...
+Visualizations saved to outputs/
+
+Simulating pit strategies...
+
+Optimal Strategy:
+Best Pit Lap: 23
+Total Race Time: 5487.34s (91.46 min)
+Time Gain vs Worst Strategy: 12.45s
+
+Generating strategy visualizations...
+
+============================================================
+Pipeline Complete!
+============================================================
+
+All outputs saved to: outputs/
+
+Generated Files:
+  - XGBoost_predictions.png
+  - XGBoost_residuals.png
+  - feature_importance.png
+  - degradation_curves.png
+  - strategy_comparison.png
